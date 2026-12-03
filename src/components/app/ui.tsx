@@ -539,7 +539,7 @@ export function PrintHead({ title }: { title: ReactNode }) {
   return (
     <div className="mb-4 border-b-2 border-foreground/80 pb-3 text-center">
       <div className="text-[11px] font-semibold uppercase tracking-widest text-muted-foreground">
-        Tribhuvan University Affiliate
+        Affiliated to Tribhuvan University
       </div>
       <div className="font-display text-xl font-bold uppercase tracking-wide text-primary sm:text-2xl">
         {profile?.campus || "MYAGDI MULTIPLE CAMPUS"}
